@@ -31,8 +31,9 @@ Meu maior diferencial hoje é o desenvolvimento de uma aplicação full-stack co
 ## 🌟 Projeto em Destaque
 ### 🛒 CDR - Clube da Rua (E-commerce)
 Este é o meu projeto principal, onde demonstro minha capacidade de integrar o Front-end com serviços reais de mercado.
-- **Destaque:** Integração completa com API de Pagamento (Checkout Seguro).
-- **Tecnologias:** React, Node.js e JavaScript.
+- **Destaque:** Interface 100% responsiva com design 'Dark Mode' e foco em performance de carregamento.
+- **Tecnologias:** HTML5 semântico, CSS3 avançado e JavaScript.
+-**Diferencial:**  Estruturação pensada na jornada do usuário e na identidade visual da marca.
 - **Status:** Em desenvolvimento ativo.
 
 ---
