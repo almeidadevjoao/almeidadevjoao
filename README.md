@@ -1,12 +1,12 @@
 # João Almeida 
 
 ## 💻 Sobre Mim
-Sou um Desenvolvedor Front-end em início de carreira, focado em criar interfaces modernas, responsivas e funcionais. Atualmente, dedico meus estudos ao ecossistema **JavaScript**, transitando entre o desenvolvimento de interfaces com **React** e a construção de APIs com **Node.js**.
+Sou um Desenvolvedor Front-end focado em criar interfaces modernas, responsivas e de alto impacto visual. Atualmente, aprofundo meus conhecimentos no ecossistema JavaScript (React e Node.js), aplicando boas práticas de Clean Code e componentização.
 
-Meu maior diferencial hoje é o desenvolvimento de uma aplicação full-stack com **integração de API de pagamento**, onde aplico conceitos de segurança, gerenciamento de estado e fluxos complexos de usuário.
+Meu foco atual é o desenvolvimento de Landing Pages de alta conversão e interfaces institucionais premium, onde aplico conceitos de usabilidade (UX), acessibilidade e performance.
 
--   Projeto Atual: **E-commerce com Checkout Transacional**
--   Estudando: **Node.js, TypeScript e Clean Code**
+-   Projeto Atual: **Landing Page Institucional Premium - CDR Clube da Rua**
+-   Estudando: **React, Node.js e Clean Code**
 -   Objetivo: Minha primeira oportunidade como Desenvolvedor Front-end / Júnior
 -   Contato: almeidadevjoao@gmail.com. 
 
@@ -33,7 +33,7 @@ Meu maior diferencial hoje é o desenvolvimento de uma aplicação full-stack co
 Este é o meu projeto principal, onde demonstro minha capacidade de integrar o Front-end com serviços reais de mercado.
 - **Destaque:** Interface 100% responsiva com design 'Dark Mode' e foco em performance de carregamento.
 - **Tecnologias:** HTML5 semântico, CSS3 avançado e JavaScript.
--**Diferencial:**  Estruturação pensada na jornada do usuário e na identidade visual da marca.
+- **Diferencial:**  Estruturação pensada na jornada do usuário e na identidade visual da marca.
 - **Status:** Em desenvolvimento ativo.
 
 ---
